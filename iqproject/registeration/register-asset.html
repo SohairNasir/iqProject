@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MaintainIQ - Register Asset</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="register.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Main Form Card -->
+      <main class="form-card">
+        <header class="card-header">
+          <div class="logo-icon"><i class="fa-solid fa-qrcode"></i></div>
+          <div>
+            <h2>Register Campus Asset</h2>
+            <p>Give every physical asset a digital identity</p>
+          </div>
+        </header>
+
+        <form id="asset-form" autocomplete="off">
+          <!-- HTML Form Grid Section -->
+          <div class="form-grid">
+            <div class="input-box">
+              <label for="asset-name">Asset Name</label>
+              <div class="input-field">
+                <i class="fa-solid fa-cube"></i>
+                <input
+                  type="text"
+                  id="asset-name"
+                  placeholder="e.g., Classroom AC 02"
+                />
+              </div>
+              <!-- Error field for Name -->
+              <span class="error-msg" id="name-error"></span>
+            </div>
+
+            <div class="input-box">
+              <label for="asset-code">Unique Asset Code</label>
+              <div class="input-field">
+                <i class="fa-solid fa-tag"></i>
+                <input
+                  type="text"
+                  id="asset-code"
+                  placeholder="e.g., CLG-AC-02"
+                />
+              </div>
+              <!-- Error field for Code -->
+              <span class="error-msg" id="code-error"></span>
+            </div>
+
+            <div class="input-box">
+              <label for="asset-category">Category</label>
+              <div class="input-field">
+                <i class="fa-solid fa-layer-group"></i>
+                <select id="asset-category">
+                  <option value="" disabled selected>Select Category</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="Furniture">Furniture</option>
+                  <option value="Plumbing">Plumbing</option>
+                </select>
+              </div>
+              <!-- Error field for Category -->
+              <span class="error-msg" id="cat-error"></span>
+            </div>
+
+            <div class="input-box">
+              <label for="asset-location">Location / Room</label>
+              <div class="input-field">
+                <i class="fa-solid fa-location-dot"></i>
+                <input
+                  type="text"
+                  id="asset-location"
+                  placeholder="e.g., Block B, Room 102"
+                />
+              </div>
+              <!-- Error field for Location -->
+              <span class="error-msg" id="loc-error"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary">
+            <span>Register & Generate QR</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </main>
+
+      <!-- Dynamic QR Label Showcase Sidebar -->
+      <aside class="label-preview">
+        <div class="placeholder-view" id="qr-placeholder">
+          <i class="fa-solid fa-print"></i>
+          <p>
+            Fill the form data to generate an official print-ready QR label
+            sheet.
+          </p>
+        </div>
+
+        <!-- This will be shown via JS later, styled ready -->
+        <div class="official-label" id="qr-label" style="display: none">
+          <div class="label-brand">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>CAMPUS MAINTENANCE</span>
+          </div>
+          <div class="label-details">
+            <h3 id="preview-name">Classroom AC 02</h3>
+            <p id="preview-code">CODE: CLG-AC-02</p>
+            <p id="preview-loc">LOC: Block B, Room 102</p>
+          </div>
+          <div class="qr-box">
+            <!-- Placeholder QR image layout -->
+            <div class="qr-mockup"><i class="fa-solid fa-qrcode"></i></div>
+          </div>
+          <span class="scan-instruction">SCAN TO REPORT ISSUE</span>
+        </div>
+      </aside>
+    </div>
+
+    <script src="register-asset.js" type="module"></script>
+  </body>
+</html>

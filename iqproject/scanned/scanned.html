@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Status - MaintainIQ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="scanned.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="result-card">
+            <header class="card-header">
+                <div class="logo-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+                <h2>Complaint Track Status</h2>
+                <p>Real-time progress of your reported issue</p>
+            </header>
+
+            <div id="content">
+                <div class="main-loader">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <span>Fetching live status from database...</span>
+                </div>
+            </div>
+            
+            <button class="btn-back" onclick="window.history.back()">
+                <i class="fas fa-arrow-left"></i> Go Back
+            </button>
+        </div>
+    </div>
+    <script type="module" src="scanned.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Navigation Utility Panel -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h2>Admin Control Center</h2>
+        </div>
+        <div class="user-profile">
+            <span id="user-email">Syncing Account...</span>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Content Workspace -->
+    <main class="dashboard-container">
+        <header class="welcome-section">
+            <h1 id="welcome-message">Administrative Management Terminal</h1>
+            <p>Monitor live complaints and update project status instantly.</p>
+        </header>
+
+        <!-- Automated Diagnostic Feed -->
+        <div class="ai-banner" style="background: rgba(56, 189, 248, 0.1); border: 1px solid #38bdf8; padding: 1rem; border-radius: 8px; margin-bottom: 2rem; color: #f8fafc;">
+            <span id="ai-text">Fetching automated infrastructure reports...</span>
+        </div>
+
+        <!-- Metric Counter Grid Arrays -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+                <div class="stat-info">
+                    <h3>Total Complaints</h3>
+                    <p id="stat-total">0</p>
+                </div>
+            </div>
+            <div class="stat-card warning">
+                <div class="stat-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                <div class="stat-info">
+                    <h3>Pending Review</h3>
+                    <p id="stat-pending">0</p>
+                </div>
+            </div>
+            <div class="stat-card success">
+                <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                <div class="stat-info">
+                    <h3>Resolved Tasks</h3>
+                    <p id="stat-resolved">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Subscribed Real-time Feeds -->
+        <section class="projects-section">
+            <h2 style="margin-bottom: 1.5rem;">Active Workspace Issues</h2>
+            <div id="issues-container" class="issues-grid">
+                <!-- Worker pipelines will load cards dynamically here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Module Orchestration -->
+    <script type="module" src="admin-dashboard.js"></script>
+</body>
+</html>

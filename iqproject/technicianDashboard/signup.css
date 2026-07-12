@@ -1,0 +1,200 @@
+/* --- Global Variables matching Complete App Theme --- */
+:root {
+    --bg-color: #f1f5f9;
+    --card-bg: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --primary: #0ea5e9;
+    --accent: #0d9488;
+    --accent-light: #ccfbf1;
+    --danger: #ef4444;
+    --border-color: #e2e8f0;
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+    --radius: 16px;
+    --transition: all 0.25s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+/* --- Centered Container --- */
+.signup-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.signup-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-xl);
+    border: 1px solid var(--border-color);
+}
+
+/* Card Header Layout */
+.card-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.logo-icon {
+    background-color: var(--accent-light);
+    color: var(--accent);
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin: 0 auto 1rem auto;
+}
+
+.card-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+}
+
+.card-header p {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+/* --- Input Groups & Fields --- */
+.input-group {
+    margin-bottom: 1.25rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.input-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Icons inside inputs */
+.input-field > i:first-child {
+    position: absolute;
+    left: 1rem;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    pointer-events: none;
+}
+
+/* Eye icon toggle alignment */
+.input-field .toggle-password {
+    position: absolute;
+    right: 1rem;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.input-field .toggle-password:hover {
+    color: var(--text-main);
+}
+
+/* Master Input Fields & Dropdowns Styling */
+.all-inputs {
+    width: 100%;
+    padding: 0.75rem 2.5rem 0.75rem 2.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: var(--text-main);
+    background-color: #f8fafc;
+    transition: var(--transition);
+}
+
+/* Select specific overrides */
+select.all-inputs {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1rem;
+}
+
+/* Focus States */
+.all-inputs:focus {
+    outline: none;
+    border-color: var(--accent);
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.1);
+}
+
+/* --- Error Messaging Style --- */
+.Error-filed {
+    font-size: 0.75rem;
+    color: var(--danger);
+    margin-top: 0.35rem;
+    min-height: 15px;
+    font-weight: 500;
+}
+
+/* --- Submit Button & Loading State --- */
+#submit-btn {
+    width: 100%;
+    background-color: var(--text-main);
+    color: #ffffff;
+    border: none;
+    padding: 0.85rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    transition: var(--transition);
+    margin-top: 0.5rem;
+}
+
+#submit-btn:hover {
+    background-color: #1e293b;
+    transform: translateY(-1px);
+}
+
+#submit-btn:active {
+    transform: translateY(0);
+}
+
+.loader-icon {
+    font-size: 1rem;
+}
+
+/* --- Mobile View Adjustments --- */
+@media (max-width: 480px) {
+    .signup-card {
+        padding: 1.5rem;
+    }
+    .card-header h2 {
+        font-size: 1.35rem;
+    }
+}

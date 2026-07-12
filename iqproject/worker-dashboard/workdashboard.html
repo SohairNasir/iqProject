@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Dashboard - MaintainIQ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon"><i class="fas fa-user-gear"></i></div>
+            <h2>Worker Portal</h2>
+        </div>
+        <div class="user-profile">
+            <div class="user-info">
+                <i class="fas fa-circle-user"></i>
+                <span id="user-email">Loading...</span>
+            </div>
+            <button id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <header class="welcome-section">
+            <h1 id="welcome-message">Welcome back!</h1>
+            <p>Here are the complaints and tasks assigned to your specialization.</p>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-list-check"></i></div>
+                <div>
+                    <h3>Assigned Tasks</h3>
+                    <p id="total-projects">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <h2><i class="fas fa-folder-open"></i> Your Active Work Orders</h2>
+            <div id="projects-container" class="projects-grid">
+                <div class="main-loader">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <span>Loading assigned tasks...</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>

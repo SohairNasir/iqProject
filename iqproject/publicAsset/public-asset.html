@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Issue - Asset Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="public-style.css">
+</head>
+<body>
+
+    <div class="public-container">
+        <div class="asset-card">
+            
+            <div class="card-header">
+                <h2 id="display-name"><i class="fa-solid fa-cube"></i> Loading Asset...</h2>
+                <span class="status-badge" id="display-status">---</span>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-tag"></i></div>
+                    <div>
+                        <p class="label">Asset Code</p>
+                        <p class="value" id="display-code">---</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <p class="label">Location</p>
+                        <p class="value" id="display-loc">---</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="report-section">
+                <h3><i class="fa-solid fa-triangle-exclamation"></i> Report a Problem</h3>
+                <p class="section-desc">Agar is asset mein koi kharabi ya masla hai, toh neechay details fill karke report karein.</p>
+
+                <form id="report-form">
+                    <div class="input-box">
+                        <label for="issue-title">Issue Summary</label>
+                        <div class="input-field">
+                            <i class="fa-solid fa-heading"></i>
+                            <input type="text" id="issue-title" placeholder="e.g., Fan speed is too slow / AC not cooling" required>
+                        </div>
+                        <span class="error-msg" id="title-error"></span>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="issue-desc">Detailed Description</label>
+                        <div class="input-field textarea-field">
+                            <i class="fa-solid fa-comment-dots"></i>
+                            <textarea id="issue-desc" rows="4" placeholder="Maslay ki poori tafseel likhein..." required></textarea>
+                        </div>
+                        <span class="error-msg" id="desc-error"></span>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="reporter-name">Your Name (Optional)</label>
+                        <div class="input-field">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="reporter-name" placeholder="e.g., Ali Khan">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit" id="submit-report-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Submit Report
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="public-asset.js" type="module"></script>    
+</body>
+</html>

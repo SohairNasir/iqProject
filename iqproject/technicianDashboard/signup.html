@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Sign Up - MaintainIQ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+<div class="signup-container">
+    <div class="signup-card">
+        <header class="card-header">
+            <div class="logo-icon"><i class="fas fa-user-gear"></i></div>
+            <h2>Worker Registration</h2>
+            <p>Create your operational account to start managing assets.</p>
+        </header>
+
+        <form id="signup-form" autocomplete="off">
+            
+            <div class="input-group">
+                <label for="worker-name">Full Name</label>
+                <div class="input-field">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="worker-name" class="all-inputs" placeholder="e.g., Ali Khan">
+                </div>
+                <div class="Error-filed"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="worker-phone">Phone Number</label>
+                <div class="input-field">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" id="worker-phone" class="all-inputs" placeholder="e.g., 03001234567">
+                </div>
+                <div class="Error-filed"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="worker-role">Specialization / Job Role</label>
+                <div class="input-field">
+                    <i class="fas fa-briefcase"></i>
+                    <select id="worker-role" class="all-inputs">
+                        <option value="" disabled selected>Select Your Specialization</option>
+                        <option value="Hardware Expert">Hardware Expert</option>
+                        <option value="Network Specialist">Network Specialist</option>
+                        <option value="Software Support">Software Support</option>
+                    </select>
+                </div>
+                <div class="Error-filed"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <div class="input-field">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" class="all-inputs" placeholder="name@college.com">
+                </div>
+                <div class="Error-filed"></div>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <div class="input-field">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" class="all-inputs" placeholder="••••••••">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="Error-filed"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-pass">Confirm Password</label>
+                <div class="input-field">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="confirm-pass" class="all-inputs" placeholder="••••••••">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="Error-filed"></div>
+            </div>
+
+            <button type="submit" id="submit-btn">
+                <span>Sign Up</span>
+                <i class="fas fa-spinner fa-spin loader" style="display: none;"></i>
+            </button>
+        </form>
+    </div>
+</div>
+
+<script type="module" src="signup.js"></script>
+</body>
+</html>
